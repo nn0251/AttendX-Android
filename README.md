@@ -1,65 +1,91 @@
 # AttendX
 
-**An Android attendance and academic management application.**
+### Android Attendance & Academic Management
 
-[![AttendX Android Build](https://github.com/nn0251/AttendX-Android/actions/workflows/android.yml/badge.svg)](https://github.com/nn0251/AttendX-Android/actions/workflows/android.yml)
+[![Android Build](https://github.com/nn0251/AttendX-Android/actions/workflows/android.yml/badge.svg)](https://github.com/nn0251/AttendX-Android/actions/workflows/android.yml)
 
-AttendX is an Android application designed to help students manage attendance and organize important academic information in one place. It brings together attendance tracking, calendars, timetables, subjects, examinations and academic planning in a clean interface.
+AttendX is an Android application designed to help students track attendance and organize their academic activities in one place.
+
+The project focuses on simplifying attendance management through a clean interface, academic planning tools, calendar integration and configurable attendance rules.
+
+---
 
 ## Screenshots
 
 <p align="center">
-  <img src="Home%20page.png" width="250" alt="AttendX Home Page" />
-  <img src="calander.png" width="250" alt="Attendance Calendar" />
+  <img src="docs/screenshots/Home%20page.png" width="250" alt="AttendX Home Page" />
+  <img src="docs/screenshots/calander.png" width="250" alt="Attendance Calendar" />
 </p>
 
 <p align="center">
-  <img src="timetable.png" width="250" alt="Timetable" />
-  <img src="subjects.png" width="250" alt="Subjects" />
+  <img src="docs/screenshots/timetable.png" width="250" alt="Timetable" />
+  <img src="docs/screenshots/subjects.png" width="250" alt="Subjects" />
 </p>
 
 <p align="center">
-  <img src="more%20manu.png" width="250" alt="More Menu" />
-  <img src="exams.png" width="250" alt="Examinations" />
+  <img src="docs/screenshots/more%20manu.png" width="250" alt="More Menu" />
+  <img src="docs/screenshots/exams.png" width="250" alt="Examinations" />
 </p>
 
 <p align="center">
-  <img src="holidays.png" width="250" alt="Holidays and Vacations" />
-  <img src="setting.png" width="250" alt="Settings" />
+  <img src="docs/screenshots/holidays.png" width="250" alt="Holidays and Vacations" />
+  <img src="docs/screenshots/setting.png" width="250" alt="Settings" />
 </p>
+
+---
 
 ## Features
 
-- **Attendance Tracking:** Record and monitor attendance.
-- **Attendance Calendar:** View attendance information through a calendar interface.
-- **Timetable:** Organize class schedules.
-- **Subject Management:** Manage academic subjects.
-- **Statistics:** View attendance-related statistics.
-- **Attendance Planner:** Plan attendance and evaluate attendance scenarios.
-- **Examinations:** Organize examination-related information.
-- **Holidays and Vacations:** Manage holidays and vacation periods.
-- **Account and Backup:** Access account and backup-related settings.
-- **Theme Support:** Dark and light appearance options.
-- **Floating Navigation:** Navigate through the application using a floating pill-style bottom navigation bar.
+### Academic Management
+- Attendance tracking and monitoring.
+- Attendance calendar.
+- Timetable management.
+- Subject management.
+- Attendance statistics.
+
+### Planning & Organization
+- Attendance Planner.
+- Examination management.
+- Holiday and vacation management.
+- Sunday exclusion with individual overrides.
+- Configurable attendance calculation rules.
+
+### Interface & Experience
+- Dark and light themes.
+- Floating pill-style bottom navigation.
+- Dedicated sections for academic management tools.
+- Material Design 3 interface.
+
+---
 
 ## Technology Stack
 
-- **Language:** Kotlin
-- **UI:** Jetpack Compose
-- **Design System:** Material 3
-- **Local Database:** Room
-- **Build System:** Gradle
-- **Automation:** GitHub Actions
+| Technology | Purpose |
+|---|---|
+| Kotlin | Application development |
+| Jetpack Compose | UI development |
+| Material 3 | Design system |
+| Room | Local database |
+| Gradle | Build automation |
+| GitHub Actions | Continuous integration |
 
-## Project Structure
+---
+
+## Application Structure
 
 ```text
 AttendX-Android/
+│
 ├── .github/
 │   └── workflows/
 │       └── android.yml
+│
 ├── app/
 │   └── src/
+│
+├── docs/
+│   └── screenshots/
+│
 ├── gradle/
 ├── .env.example
 ├── .gitignore
@@ -70,112 +96,132 @@ AttendX-Android/
 └── settings.gradle.kts
 ```
 
+---
+
 ## Attendance Calculation
 
-AttendX uses attendance rules designed to make attendance calculations more meaningful.
+AttendX uses configurable attendance rules to make attendance calculations more meaningful.
 
-The planned and implemented rules include:
+The attendance system accounts for:
 
-- Sundays can be excluded from attendance calculations by default, with individual overrides.
-- Confirmed holidays and vacations can be excluded from attendance calculations.
-- Suggested holidays are not treated as confirmed until accepted.
-- Overlapping vacation periods should not be counted twice.
-- Days without scheduled classes should not automatically be treated as absences.
-- Subject activity and syllabus-related dates can affect attendance calculations.
+- Sundays, which are excluded by default unless individually overridden.
+- Confirmed holidays and vacations.
+- Holiday suggestions, which require confirmation before being treated as holidays.
+- Overlapping vacation periods without double-counting.
+- Days without scheduled classes, which should not automatically count as absences.
+- Subject activity and syllabus-related dates.
 
-Actual behaviour depends on the implemented app version and its configured data.
+These rules are intended to provide more accurate attendance calculations based on the student's academic schedule.
 
-## Privacy and Data
+---
 
-AttendX is designed around local-first usage.
+## Data & Privacy
 
-- A mandatory user account is not required for basic local usage.
-- Room is used for local database storage.
+AttendX follows a local-first approach.
+
+- Basic app usage does not require a mandatory account.
+- Room provides local database storage.
 - Calendar access is permission-based.
-- Holiday import uses calendar read access.
-- Calendar export or other write operations require the relevant permission when the user initiates them.
+- Holiday import uses calendar read permission.
+- Calendar export requires relevant permission when initiated by the user.
 
-Cloud backup and synchronization should not be considered available unless separately configured and implemented.
+Cloud synchronization and backup should not be considered available unless separately configured and implemented.
+
+---
+
+## Continuous Integration
+
+AttendX uses GitHub Actions to automate the Android build process.
+
+The workflow performs the following tasks:
+
+1. Checks out the repository.
+2. Sets up Java 21.
+3. Sets up the Android SDK.
+4. Configures Gradle.
+5. Runs unit tests.
+6. Builds the debug APK.
+7. Uploads the APK as a workflow artifact.
+
+The generated debug APK can be downloaded from the Artifacts section of a successful GitHub Actions run.
+
+---
 
 ## Building the Project
 
 ### Requirements
 
-- Android Studio or another compatible Android development environment.
-- JDK 21.
-- Android SDK.
-- Gradle wrapper included in the repository.
+- JDK 21
+- Android SDK
+- Gradle wrapper included in the repository
 
-### Build using Gradle
-
-Clone the repository:
+### Clone the repository
 
 ```bash
 git clone https://github.com/nn0251/AttendX-Android.git
 ```
 
-Open the project directory:
+### Open the project directory
 
 ```bash
 cd AttendX-Android
 ```
 
-Run unit tests:
+### Run unit tests
 
 ```bash
 ./gradlew :app:testDebugUnitTest
 ```
 
-Build the debug APK:
+### Build the debug APK
 
 ```bash
 ./gradlew :app:assembleDebug
 ```
 
-The generated APK is normally located at:
+The generated APK is normally available at:
 
 ```text
 app/build/outputs/apk/debug/app-debug.apk
 ```
 
-On Windows, use `gradlew.bat` if available, or run the commands through a compatible shell.
-
-## Continuous Integration
-
-This repository uses GitHub Actions to automate the Android build process.
-
-The workflow is configured to:
-
-- Set up Java and the Android SDK.
-- Prepare the Gradle environment.
-- Run unit tests.
-- Build the debug APK.
-- Upload the generated APK as a workflow artifact.
-
-The build status badge at the top links to the workflow.
+---
 
 ## Current Limitations
 
-AttendX is an evolving project. Not every planned feature is necessarily available in the current build.
+AttendX is an evolving project. Some capabilities may require further development or testing.
 
-- Cloud synchronization and backup are not configured as complete services.
-- Some account and backup functionality may be limited.
-- Notification scheduling and other future enhancements require separate implementation and testing.
-
-## Development
-
-AttendX was developed through an AI-assisted workflow using Google AI Studio.
-
-The project involved defining product requirements, making UI and feature decisions, reviewing generated code, managing source files, troubleshooting builds and configuring GitHub Actions.
-
-AI assistance was used during development; the project should not be represented as entirely hand-written code.
-
-## Project Status
-
-**An ongoing Android development project.**
-
-The repository contains the Android source code and an automated build workflow. Features and behaviour may evolve as development continues.
+- Cloud backup and synchronization are not configured as complete services.
+- Account-related functionality may be limited.
+- Notification scheduling and other future enhancements require further implementation.
+- Features and behaviour may change as development continues.
 
 ---
 
-*Built as a student Android development project.*
+## Development Approach
+
+AttendX was developed through an AI-assisted workflow using Google AI Studio.
+
+Development involved:
+
+- Defining application requirements.
+- Making product and interface decisions.
+- Planning features and attendance rules.
+- Reviewing and refining generated code.
+- Managing project files and source code.
+- Troubleshooting build issues.
+- Configuring GitHub Actions for automated testing and APK generation.
+
+AI assistance was used during development, alongside human direction, review and project management.
+
+---
+
+## Project Status
+
+**Ongoing development**
+
+AttendX is a student Android development project. Its source code, build workflow and documentation are maintained in this repository.
+
+---
+
+**Repository:** [nn0251/AttendX-Android](https://github.com/nn0251/AttendX-Android)
