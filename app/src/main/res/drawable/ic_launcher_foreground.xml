@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Calendar Body Outline & Fill -->
+    <path
+        android:fillColor="#1C2934"
+        android:strokeColor="#253540"
+        android:strokeWidth="1.5"
+        android:pathData="M34,30 h40 a8,8 0 0 1 8,8 v38 a8,8 0 0 1 -8,8 h-40 a8,8 0 0 1 -8,-8 v-38 a8,8 0 0 1 8,-8 z" />
+    <!-- Calendar Header Bar -->
+    <path
+        android:fillColor="#253540"
+        android:pathData="M34,30 h40 a8,8 0 0 1 8,8 v8 h-56 v-8 a8,8 0 0 1 8,-8 z" />
+    <!-- Binder Rings in Teal -->
+    <path
+        android:fillColor="#5CE0C0"
+        android:pathData="M40,23 h4 a2,2 0 0 1 2,2 v9 a2,2 0 0 1 -2,2 h-4 a2,2 0 0 1 -2,-2 v-9 a2,2 0 0 1 2,-2 z" />
+    <path
+        android:fillColor="#5CE0C0"
+        android:pathData="M64,23 h4 a2,2 0 0 1 2,2 v9 a2,2 0 0 1 -2,2 h-4 a2,2 0 0 1 -2,-2 v-9 a2,2 0 0 1 2,-2 z" />
+    <!-- Checkmark in Teal -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5CE0C0"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M42,60 L51,69 L68,49" />
+</vector>
