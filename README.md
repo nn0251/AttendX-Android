@@ -37,6 +37,7 @@ The project focuses on simplifying attendance management through a clean interfa
 ## Features
 
 ### Academic Management
+
 - Attendance tracking and monitoring.
 - Attendance calendar.
 - Timetable management.
@@ -44,6 +45,7 @@ The project focuses on simplifying attendance management through a clean interfa
 - Attendance statistics.
 
 ### Planning & Organization
+
 - Attendance Planner.
 - Examination management.
 - Holiday and vacation management.
@@ -51,6 +53,7 @@ The project focuses on simplifying attendance management through a clean interfa
 - Configurable attendance calculation rules.
 
 ### Interface & Experience
+
 - Dark and light themes.
 - Floating pill-style bottom navigation.
 - Dedicated sections for academic management tools.
@@ -71,13 +74,15 @@ The project focuses on simplifying attendance management through a clean interfa
 
 ---
 
-## Application Structure
-
 ## Technical Documentation
 
 - [Architecture](docs/ARCHITECTURE.md)
 - [Attendance Logic](docs/ATTENDANCE-LOGIC.md)
 - [Database](docs/DATABASE.md)
+
+---
+
+## Application Structure
 
 ```text
 AttendX-Android/
